@@ -67,3 +67,26 @@ AVA-NAV/
 
 ### Research direction
 The next experimental stage is a reproducible A* versus Dijkstra benchmark across fixed map seeds, grid sizes, and obstacle densities. Results should report success rate, path cost, expanded nodes, and planning-time distributions. No comparative performance conclusions should be drawn until those experiments are run.
+
+## Benchmark Results
+
+AVA-NAV compares A* and Dijkstra across four grid configurations,
+using 20 randomized trials per configuration.
+
+### 1. Search Effort
+
+Comparison of median expanded nodes.
+
+![Search Effort](docs/expanded_nodes.png)
+
+### 2. Planning Time
+
+Comparison of median planning time.
+
+![Planning Time](docs/planning_time.png)
+
+### 3. Pathfinding Success Rate
+
+Percentage of randomly generated maps successfully solved.
+
+![Success Rate](docs/success_rate.png)
